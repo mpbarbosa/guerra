@@ -1,0 +1,20 @@
+{
+  "name": "guerra",
+  "version": "1.0.0",
+  "description": "Web page with news on war",
+  "homepage": "https://github.com/mpbarbosa/guerra#readme",
+  "bugs": {
+    "url": "https://github.com/mpbarbosa/guerra/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mpbarbosa/guerra.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
